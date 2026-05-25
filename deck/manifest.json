@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "deckx.deck.v1",
+  "id": "deckx-starter-basic",
+  "title": "DeckX Starter Basic",
+  "aspectRatio": "16:9",
+  "durationSec": 360,
+  "theme": {
+    "css": "./styles/theme.css"
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "description": "A minimal DeckX source project for creating a first HTML presentation package.",
+    "authors": [
+      {
+        "name": "DeckX Project",
+        "role": "maintainer"
+      }
+    ],
+    "tags": ["starter", "deckx", "authoring", "safe-deck"],
+    "language": "ko-KR",
+    "license": "MIT",
+    "thumbnail": "./assets/thumbnail.svg",
+    "generator": {
+      "name": "DeckX starter template"
+    },
+    "custom": {
+      "starter": true,
+      "sourceFolder": "examples/deckx-starter-basic"
+    }
+  },
+  "slides": [
+    {
+      "id": "start-with-folder",
+      "title": "DeckX는 폴더에서 시작합니다",
+      "source": "./slides/001-start-with-folder.html",
+      "notes": "./notes/001-start-with-folder.md",
+      "timingSec": 80,
+      "className": "starter-slide starter-title",
+      "footer": "deckx-starter-basic"
+    },
+    {
+      "id": "manifest-is-contract",
+      "title": "manifest가 발표 파일의 계약입니다",
+      "source": "./slides/002-manifest-is-contract.html",
+      "notes": "./notes/002-manifest-is-contract.md",
+      "timingSec": 90,
+      "className": "starter-slide starter-contract",
+      "footer": "manifest.json"
+    },
+    {
+      "id": "separate-slide-and-notes",
+      "title": "슬라이드와 노트를 분리합니다",
+      "source": "./slides/003-separate-slide-and-notes.html",
+      "notes": "./notes/003-separate-slide-and-notes.md",
+      "timingSec": 90,
+      "className": "starter-slide starter-notes",
+      "footer": "slides/*.html + notes/*.md"
+    },
+    {
+      "id": "validate-package-present",
+      "title": "검증하고 패키징한 뒤 발표합니다",
+      "source": "./slides/004-validate-package-present.html",
+      "notes": "./notes/004-validate-package-present.md",
+      "timingSec": 100,
+      "className": "starter-slide starter-ship",
+      "footer": "validate -> pack -> present"
+    }
+  ]
+}
+

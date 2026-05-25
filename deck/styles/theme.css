@@ -1,0 +1,216 @@
+.starter-slide {
+  --starter-blue: #2563eb;
+  --starter-orange: #f97316;
+  --starter-green: #16a34a;
+  --starter-text: #172033;
+  --starter-muted: #667085;
+  --starter-line: #d8e0ea;
+  --starter-panel: #ffffff;
+  justify-content: flex-start;
+  background:
+    linear-gradient(90deg, rgba(37, 99, 235, 0.08), transparent 40%),
+    linear-gradient(180deg, #ffffff 0%, #f6f8fb 100%);
+  color: var(--starter-text);
+  padding: 70px 86px;
+}
+
+.starter-content {
+  display: grid;
+  width: 100%;
+  max-width: 1108px;
+  gap: 28px;
+}
+
+.starter-kicker {
+  margin: 0;
+  color: var(--starter-blue);
+  font-size: 17px;
+  font-weight: 850;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.starter-content h1 {
+  max-width: 950px;
+  margin: 0;
+  color: var(--starter-text);
+  font-size: 62px;
+  line-height: 1.06;
+  letter-spacing: 0;
+}
+
+.starter-content h1 em {
+  color: var(--starter-orange);
+  font-style: normal;
+}
+
+.starter-lead {
+  max-width: 900px;
+  margin: 0;
+  color: #475467;
+  font-size: 28px;
+  line-height: 1.5;
+}
+
+.starter-folder-map {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.starter-folder-map span,
+.starter-two-panel article,
+.starter-steps li,
+.starter-code {
+  border: 1px solid var(--starter-line);
+  border-radius: 8px;
+  background: var(--starter-panel);
+  box-shadow: 0 16px 34px rgba(16, 24, 40, 0.08);
+}
+
+.starter-folder-map span {
+  display: grid;
+  min-height: 88px;
+  place-items: center;
+  color: #344054;
+  font-size: 21px;
+  font-weight: 850;
+}
+
+.starter-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 430px;
+  align-items: stretch;
+  gap: 22px;
+}
+
+.starter-split h2 {
+  margin: 0 0 18px;
+  color: var(--starter-text);
+  font-size: 31px;
+}
+
+.starter-list {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.starter-list li {
+  position: relative;
+  border-bottom: 1px solid var(--starter-line);
+  padding: 0 0 12px 34px;
+  color: #344054;
+  font-size: 25px;
+  line-height: 1.38;
+}
+
+.starter-list li::before {
+  position: absolute;
+  left: 0;
+  color: var(--starter-orange);
+  content: ">";
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-weight: 850;
+}
+
+.starter-code {
+  min-width: 0;
+  margin: 0;
+  background: #111827;
+  color: #e0f2fe;
+  padding: 24px;
+  white-space: pre-wrap;
+}
+
+.starter-code code {
+  color: inherit;
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.starter-two-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.starter-two-panel article {
+  display: grid;
+  min-height: 260px;
+  align-content: start;
+  gap: 18px;
+  padding: 28px;
+}
+
+.starter-two-panel span {
+  color: var(--starter-blue);
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 19px;
+  font-weight: 850;
+}
+
+.starter-two-panel strong {
+  color: var(--starter-text);
+  font-size: 34px;
+  line-height: 1.16;
+}
+
+.starter-two-panel p {
+  margin: 0;
+  color: var(--starter-muted);
+  font-size: 25px;
+  line-height: 1.46;
+}
+
+.starter-steps {
+  display: grid;
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.starter-steps li {
+  display: grid;
+  grid-template-columns: 54px 150px minmax(0, 1fr);
+  align-items: center;
+  gap: 18px;
+  padding: 18px;
+}
+
+.starter-steps span {
+  display: grid;
+  width: 54px;
+  height: 54px;
+  place-items: center;
+  border-radius: 999px;
+  background: #fff7ed;
+  color: #c2410c;
+  font-size: 22px;
+  font-weight: 850;
+}
+
+.starter-steps strong {
+  color: var(--starter-text);
+  font-size: 25px;
+}
+
+.starter-steps code {
+  color: var(--starter-blue);
+  font-family: "SFMono-Regular", Consolas, monospace;
+  font-size: 16px;
+  line-height: 1.36;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+body[data-motion="reduced"] .starter-slide *,
+body[data-motion="paused"] .starter-slide * {
+  animation-duration: 1ms;
+  animation-play-state: paused;
+}

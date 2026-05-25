@@ -1,0 +1,23 @@
+{
+  "name": "deckx-starter-basic",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Minimal starter project for creating a DeckX HTML presentation package.",
+  "scripts": {
+    "validate": "node scripts/validate-deckx.mjs deck",
+    "pack": "node scripts/pack-deckx.mjs deck dist/deckx-starter-basic.deckx",
+    "build": "npm run validate && npm run pack"
+  },
+  "keywords": [
+    "deckx",
+    "presentation",
+    "html-slides",
+    "starter"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "fflate": "^0.8.2"
+  }
+}
+
